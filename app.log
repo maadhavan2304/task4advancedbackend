@@ -1,0 +1,51 @@
+INFO:root:Server started successfully
+2026-05-07 23:44:21,745 - INFO - HMS API Server started and logging initialized.
+2026-05-08 00:04:11,575 - INFO - HMS API Server started and logging initialized.
+2026-05-08 00:04:56,498 - INFO - HMS API Server started and logging initialized.
+2026-05-08 00:21:56,049 - INFO - HMS API Server started and logging initialized.
+2026-05-11 16:15:41,405 - INFO - HMS API Server started and logging initialized.
+2026-05-11 16:18:30,102 - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\91944\AppData\Roaming\Python\Python314\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-11 16:20:41,985 - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\91944\AppData\Roaming\Python\Python314\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-11 16:20:54,610 - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\91944\AppData\Roaming\Python\Python314\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-11 16:21:39,332 - INFO - HMS API Server started and logging initialized.
+2026-05-11 16:22:25,855 - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\91944\AppData\Roaming\Python\Python314\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-11 16:24:10,179 - INFO - HMS API Server started and logging initialized.
+2026-05-11 16:24:53,908 - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\91944\AppData\Roaming\Python\Python314\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-11 16:27:32,805 - INFO - HMS API Server started and logging initialized.
+2026-05-11 16:27:52,895 - INFO - HMS API Server started and logging initialized.
+2026-05-11 16:28:16,220 - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\91944\AppData\Roaming\Python\Python314\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-11 16:31:50,193 - INFO - HMS API Server started and logging initialized.
+2026-05-11 16:33:16,428 - INFO - HMS API Server started and logging initialized.
+2026-05-11 16:42:13,882 - INFO - HMS API Server started and logging initialized.
+2026-05-11 16:47:13,376 - INFO - HMS API Server started and logging initialized.
+2026-05-11 16:50:24,494 - INFO - HMS API Server started and logging initialized.
